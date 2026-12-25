@@ -17,10 +17,7 @@
 
 ## 4. Kiến trúc & Phân hoạch hệ thống mạng
 
-### 4.1. Sơ đồ mạng
-![Sơ đồ mạng](so-do-mang.png)
-
-### 4.2. Kết nối biên & Bảo mật (Outside / Firewall / Core)
+### 4.1. Kết nối biên & Bảo mật (Outside / Firewall / Core)
 - **Internet & Router biên (`ISP`):**
   - Kết nối Cloud-PT (`INTERNET`) qua cổng `Se0/0/0`.
   - Kết nối xuống Firewall ASA (`Gig1/1`) qua cổng `Gig0/0` — dải mạng **`209.165.200.224/29`** *(OUTSIDE)*.
@@ -31,7 +28,7 @@
   - `Gig1/4`: Kết nối xuống **`Core SW2`** (`2.2.2.2`).
 - **Lõi mạng (Core Layer):** Gồm 2 Switch Layer 3 dự phòng là **`Core SW1`** và **`Core SW2`**, nối cáp xuống toàn bộ các Switch tầng (Access Layer) để đảm bảo tính sẵn sàng cao.
 
-### 4.3. Vùng DMZ (`192.168.2.0/29`)
+### 4.2. Vùng DMZ (`192.168.2.0/29`)
 Kết nối qua Switch `S1` (2960-24TT), bao gồm các máy chủ công khai và cấu hình NAT:
 | Thiết bị | Vai trò / Dịch vụ | Địa chỉ NAT (Outside) |
 | :--- | :--- | :--- |

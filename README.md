@@ -45,7 +45,7 @@ Kết nối qua Switch `S1` (2960-24TT), bao gồm các máy chủ công khai v�
 | **VLAN 40** | Tầng 4-5: Phòng Học Lý Thuyết + Thư Viện | `192.168.40.0/24` | PC-Thư Viện, Laptop-Lý Thuyết, Smartphone-Lý Thuyết, Webcam CAM(3), WiFi Free T4-5, AP WiFi(6, 7) |
 | **VLAN 50** | Tầng 6: Hội trường Sự kiện CLB Tiếng Anh | `192.168.50.0/24` | Laptop0, Smartphone0, Webcam CAM(4), AP WiFi(8), AP WiFi(Hội Trường) |
 
-## 5. Tài khoản đăng nhập thiết bị (nếu có)
+## 5. Tài khoản đăng nhập thiết bị
 - Tường Lửa ASA : cisco123
 - CoreSW1 : cisco123
 - CoreSW2 : Cisco123
